@@ -157,3 +157,42 @@ Battle pass generates 35% of total revenue by being the only IAP with a built-in
 ### 4. 📅 Add daily engagement hooks to close the stickiness gap
 DAU/MAU stickiness of 10.9% is below the 15–20% mid-core benchmark. Retained users aren't playing every day — the game lacks daily pull. Implement a **daily challenge system** and **login reward calendar** (2 sprints of scope). Monitor stickiness ratio as the primary KPI over the following 60 days.
 
+---
+
+## 📊 Key Visualizations
+
+### 1. DAU / MAU Trends & Stickiness
+![DAU/MAU Trends](charts/01_dau_mau_trends.png)
+> Daily and monthly active user counts over the 91-day window with a 7-day rolling average. Stickiness ratio (DAU/MAU) hovers at ~10.9% — below mid-core benchmarks, motivating the daily-engagement recommendations above.
+
+---
+
+### 2. Platform & Geographic Session Breakdown
+![Platform & Geo Sessions](charts/02_platform_geo_sessions.png)
+> Session distribution split by platform (iOS 54.6% vs Android 45.4%) and by country. The US leads volume; IN and BR represent high-growth emerging markets with lower ARPU but strong install counts.
+
+---
+
+### 3. Cohort Retention Curves & Weekly Heatmap
+![Retention Curves & Heatmap](charts/03_retention_curves_heatmap.png)
+> Left: D1–D30 retention curves per signup-week cohort. Right: colour-encoded heatmap showing retention at each day offset by cohort week. D7 retention of **43.8%** significantly exceeds the casual-game industry benchmark of ~20%, confirming a mid-core player profile.
+
+---
+
+### 4. Monetisation Dashboard
+![Monetisation Dashboard](charts/04_monetisation_dashboard.png)
+> ARPU, ARPPU, paying-user rate (12.3%), revenue share by item type, and a Lorenz curve revealing that the top 5% of payers contribute 35% of total revenue. Battle Pass is the #1 SKU at $7,605 (35% of total revenue).
+
+---
+
+### 5. Churn Risk Analysis
+![Churn Analysis](charts/05_churn_analysis.png)
+> Churn-risk score distribution, logistic regression coefficients (feature importance), and ROC curve (AUC = 0.518). The near-random AUC is an honest finding — 3-day behaviour features alone are insufficient; a longer feature window is recommended.
+
+---
+
+### 6. A/B Test Results
+![A/B Test Results](charts/06_ab_test_results.png)
+> D7 retention comparison between control and treatment (new onboarding flow). The +10.2pp absolute lift is statistically significant (p < 0.0001, 95% CI: +8.3pp to +12.2pp) — a clear signal to ship the new onboarding to 100% of new installs.
+
+---
